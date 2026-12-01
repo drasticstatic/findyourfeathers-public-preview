@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
 
   // Trailing slashes for clean GitHub Pages URLs
   trailingSlash: true,
+
+  // Stops Next's build from handing an upgrade to an AI agent; upgrades come as pinned, tested PRs.
+  experimental: {
+    agentUpgrade: false,
+  },
 };
 
 export default nextConfig;
